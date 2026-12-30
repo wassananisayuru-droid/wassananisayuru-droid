@@ -124,16 +124,19 @@
 
   <br>
 
-  <!-- GITHUB STREAK -->
-  <a href="https://github.com/wassananisayuru-droid">
-    <img
-      height="165em"
-      src="https://streak-stats.demolab.com?user=wassananisayuru-droid&theme=algolia"
-      alt="GitHub Streak"
-    />
-  </a>
+  
+## 📊 GitHub Stats
 
-</p>
-rc="https://streak-stats.demolab.com?user=wassananisayuru-droid&theme=algolia" alt="GitHub Streak">
+<p align="center">
+  <a href="https://github.com/wassananisayuru-droid">
+    <img src="https://github-readme-stats.vercel.app/api?username=wassananisayuru-droid&show_icons=true&theme=algolia&include_all_commits=true&count_private=true" height="165" alt="GitHub Stats" />
+  </a>
+  <br><br>
+  <a href="https://github.com/wassananisayuru-droid">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=wassananisayuru-droid&layout=donut&langs_count=10&theme=algolia" height="180" alt="Top Languages" />
+  </a>
+  <br><br>
+  <a href="https://github.com/wassananisayuru-droid">
+    <img src="https://streak-stats.demolab.com?user=wassananisayuru-droid&theme=algolia" height="165" alt="GitHub Streak" />
   </a>
 </p>
