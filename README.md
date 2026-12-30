@@ -115,8 +115,8 @@
   <!-- TOP LANGUAGES DONUT CARD -->
   <a href="https://github.com/wassananisayuru-droid">
     <img
-      src="https://github-stats-extended.vercel.app/api/top-langs/?username=wassananisayuru-droid&layout=donut&langs_count=10&theme=algolia&hide_border=true"
-      height="180"
+      src="https://github-stats-extended.vercel.app/api/top-langs/?username=wassananisayuru-droid&layout=donut&langs_count=10&theme=algolia"
+      height="165"
       alt="Top Programming Languages"
     >
   </a>
