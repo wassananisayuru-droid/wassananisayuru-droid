@@ -96,7 +96,6 @@
 
 <br>
 
-
 <!-- GITHUB STATS -->
 ## <picture><img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Statistics.gif?raw=true" width="50px"></picture> GitHub Stats
 
@@ -105,38 +104,32 @@
   <!-- GITHUB STATS CARD -->
   <a href="https://github.com/wassananisayuru-droid">
     <img
-      height="165em"
-      src="https://github-readme-stats-eight-theta.vercel.app/api?username=wassananisayuru-droid&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"
+      src="https://github-stats-extended.vercel.app/api?username=wassananisayuru-droid&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"
+      height="165"
       alt="GitHub Stats"
-    />
+    >
   </a>
 
-  <br>
+  <br><br>
 
-  <!-- TOP LANGUAGES DONUT -->
+  <!-- TOP LANGUAGES DONUT CARD -->
   <a href="https://github.com/wassananisayuru-droid">
     <img
-      height="180em"
-      src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=wassananisayuru-droid&layout=donut&langs_count=10&theme=algolia&hide_border=true"
+      src="https://github-stats-extended.vercel.app/api/top-langs/?username=wassananisayuru-droid&layout=donut&langs_count=10&theme=algolia&hide_border=true"
+      height="180"
       alt="Top Programming Languages"
-    />
+    >
   </a>
 
-  <br>
-
-  
-## 📊 GitHub Stats
-
-<p align="center">
-  <a href="https://github.com/wassananisayuru-droid">
-    <img src="https://github-readme-stats.vercel.app/api?username=wassananisayuru-droid&show_icons=true&theme=algolia&include_all_commits=true&count_private=true" height="165" alt="GitHub Stats" />
-  </a>
   <br><br>
+
+  <!-- GITHUB STREAK CARD -->
   <a href="https://github.com/wassananisayuru-droid">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=wassananisayuru-droid&layout=donut&langs_count=10&theme=algolia" height="180" alt="Top Languages" />
+    <img
+      src="https://streak-stats.demolab.com?user=wassananisayuru-droid&theme=algolia"
+      height="165"
+      alt="GitHub Streak"
+    >
   </a>
-  <br><br>
-  <a href="https://github.com/wassananisayuru-droid">
-    <img src="https://streak-stats.demolab.com?user=wassananisayuru-droid&theme=algolia" height="165" alt="GitHub Streak" />
-  </a>
+
 </p>
