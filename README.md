@@ -38,4 +38,74 @@
 
 <br>
 
-<!--
+<!-- ABOUT -->
+## <picture><img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width="50px"></picture> About Me
+
+- 🎓 **Currently Pursuing:**  
+  2-year Diploma in Software Engineering, Information Technology &amp; AI at the **Institute of Computer Engineering Technology (iCET)**.
+
+- 🏫 **Academic Background:**  
+  Passed G.C.E. O/Ls at **Bapa, Jaya, and Munidasa Kumara Maha Vidyalaya** and A/Ls (Technology Stream) at **Malabe Boys' School**.
+
+- 🚀 **Core Technical Focus:**  
+  Java, MySQL, Web Development, App Development, AI Fundamentals, and UI / Logo &amp; Surface Pattern Design.
+
+- 💻 **I Enjoy Building:**  
+  Java console &amp; desktop apps, clean relational SQL databases, interactive web portfolios, mobile/app builds, and custom logos &amp; surface patterns for fabrics, parcels, and packaging.
+
+- 💡 **Currently Exploring:**  
+  AI fundamentals, mobile/app development, Git/GitHub workflows, ER modeling &amp; normalization, UI &amp; pattern design, clean UI/UX prototyping, and REST API basics.
+
+- 💬 **Ask Me About:**  
+  Java, MySQL, HTML, CSS, JavaScript, Git/GitHub, ER Diagrams, and Logo &amp; Surface Pattern Design.
+
+- 🤝 **Open To:**  
+  Software engineering internships, app/web &amp; coding collaborations, open-source contributions, and freelance logo &amp; surface pattern design orders.
+
+<br>
+
+<!-- TECH STACK -->
+## 💻 Tech Stack
+
+### ⌨️ Programming Languages
+<p align="left">
+  <a href="https://www.java.com" target="_blank"><img src="https://skillicons.dev/icons?i=java" alt="Java"></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"><img src="https://skillicons.dev/icons?i=js" alt="JavaScript"></a>
+</p>
+
+### 🎨 Frontend &amp; Design
+<p align="left">
+  <a href="https://html.spec.whatwg.org" target="_blank"><img src="https://skillicons.dev/icons?i=html" alt="HTML5"></a>
+  <a href="https://www.w3.org/Style/CSS/" target="_blank"><img src="https://skillicons.dev/icons?i=css" alt="CSS3"></a>
+  <a href="https://www.figma.com" target="_blank"><img src="https://skillicons.dev/icons?i=figma" alt="Figma"></a>
+</p>
+
+### 🛢️ Databases
+<p align="left">
+  <a href="https://www.mysql.com" target="_blank"><img src="https://skillicons.dev/icons?i=mysql" alt="MySQL"></a>
+</p>
+
+### 🛠️ Developer Tools &amp; Workflow
+<p align="left">
+  <a href="https://code.visualstudio.com" target="_blank"><img src="https://skillicons.dev/icons?i=vscode" alt="VS Code"></a>
+  <a href="https://git-scm.com" target="_blank"><img src="https://skillicons.dev/icons?i=git" alt="Git"></a>
+  <a href="https://github.com/wassananisayuru-droid" target="_blank"><img src="https://skillicons.dev/icons?i=github" alt="GitHub"></a>
+</p>
+
+<br>
+
+<!-- GITHUB STATS -->
+## <picture><img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Statistics.gif?raw=true" width="50px"></picture> GitHub Stats
+<p align="center">
+  <a href="https://github.com/wassananisayuru-droid">
+    <img height="165em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=wassananisayuru-droid&amp;show_icons=true&amp;theme=algolia&amp;include_all_commits=true&amp;count_private=true" alt="GitHub Stats">
+  </a>
+  <br>
+  <a href="https://github.com/wassananisayuru-droid">
+    <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wassananisayuru-droid&amp;layout=compact&amp;langs_count=8&amp;theme=algolia" alt="Top Languages">
+  </a>
+  <br>
+  <a href="https://github.com/wassananisayuru-droid">
+    <img height="165em" src="https://streak-stats.demolab.com?user=wassananisayuru-droid&amp;theme=algolia" alt="GitHub Streak">
+  </a>
+</p>
