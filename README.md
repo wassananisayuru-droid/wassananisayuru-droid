@@ -101,10 +101,10 @@
     <img height="165em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=wassananisayuru-droid&amp;show_icons=true&amp;theme=algolia&amp;include_all_commits=true&amp;count_private=true" alt="GitHub Stats">
   </a>
   <a href="https://github.com/wassananisayuru-droid">
-    <img height="165em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=wassananisayuru-droid&amp;layout=compact&amp;langs_count=8&amp;theme=algolia" alt="Top Languages">
-  </a>
-  <br>
-  <a href="https://github.com/wassananisayuru-droid">
     <img height="165em" src="https://streak-stats.demolab.com?user=wassananisayuru-droid&amp;theme=algolia" alt="GitHub Streak">
   </a>
+</p>
+
+<p align="center">
+  <sub>Primary focus: <b>Java</b> (iCET PRF coursework) &amp; <b>SQL / MySQL</b> (UrbanMart DBMS scripts)</sub>
 </p>
