@@ -96,23 +96,44 @@
 
 <br>
 
+
 <!-- GITHUB STATS -->
 ## <picture><img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Statistics.gif?raw=true" width="50px"></picture> GitHub Stats
 
 <p align="center">
+
+  <!-- GITHUB STATS CARD -->
   <a href="https://github.com/wassananisayuru-droid">
-    <img height="165em" src="https://github-readme-stats.vercel.app/api?username=wassananisayuru-droid&show_icons=true&theme=algolia&include_all_commits=true&count_private=true&hide_border=true" alt="GitHub Stats">
+    <img
+      height="165em"
+      src="https://github-readme-stats-eight-theta.vercel.app/api?username=wassananisayuru-droid&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"
+      alt="GitHub Stats"
+    />
   </a>
+
   <br>
 
-  <!-- UPDATED TOP LANGUAGES DONUT CARD -->
+  <!-- TOP LANGUAGES DONUT -->
   <a href="https://github.com/wassananisayuru-droid">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wassananisayuru-droid&layout=donut&langs_count=10&size_weight=0.5&count_weight=0.5&theme=algolia&hide_border=true&cache_seconds=1800" alt="Top Programming Languages">
+    <img
+      height="180em"
+      src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=wassananisayuru-droid&layout=donut&langs_count=10&theme=algolia&hide_border=true"
+      alt="Top Programming Languages"
+    />
   </a>
+
   <br>
 
   <!-- GITHUB STREAK -->
   <a href="https://github.com/wassananisayuru-droid">
-    <img height="165em" src="https://streak-stats.demolab.com?user=wassananisayuru-droid&theme=algolia" alt="GitHub Streak">
+    <img
+      height="165em"
+      src="https://streak-stats.demolab.com?user=wassananisayuru-droid&theme=algolia"
+      alt="GitHub Streak"
+    />
+  </a>
+
+</p>
+rc="https://streak-stats.demolab.com?user=wassananisayuru-droid&theme=algolia" alt="GitHub Streak">
   </a>
 </p>
