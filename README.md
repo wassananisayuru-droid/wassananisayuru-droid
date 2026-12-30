@@ -6,12 +6,12 @@
 <!-- PROFILE INTRO -->
 <h1 align="center">
   Hi, I'm Wassana Nisayuru
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35">
+  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35" alt="Waving hand">
 </h1>
 
 <!-- ANIMATION INTRO -->
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=%2300D4FF&size=30&center=true&vCenter=true&width=800&height=50&lines=Software+Engineering%2C+IT+%26+AI+Diploma+Student;Java+%26+MySQL+Developer;Web+%26+App+Builder;Logo+%26+Surface+Pattern+Designer;" alt="Headline">
+  <img src="https://readme-typing-svg.herokuapp.com?color=%2300D4FF&size=30&center=true&vCenter=true&width=800&height=50&lines=Software+Engineering%2C+IT+%26+AI+Diploma+Student;Java+%26+MySQL+Developer;Web+%26+App+Builder;Logo+%26+Surface+Pattern+Designer" alt="Headline">
 </div>
 
 <!-- HEADING -->
@@ -39,7 +39,7 @@
 <br>
 
 <!-- ABOUT -->
-## <picture><img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width="50px"></picture> About Me
+## <picture><img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width="50px" alt="About me"></picture> About Me
 
 - 🎓 **Currently Pursuing:**  
   2-year Diploma in Software Engineering, Information Technology &amp; AI at the **Institute of Computer Engineering Technology (iCET)**.
@@ -95,19 +95,19 @@
 <br>
 
 <!-- GITHUB STATS -->
-## <picture><img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Statistics.gif?raw=true" width="50px"></picture> GitHub Stats
+## <picture><img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Statistics.gif?raw=true" width="50px" alt="Statistics"></picture> GitHub Stats
 
 <p align="center">
   <a href="https://github.com/wassananisayuru-droid">
     <img
-      src="https://github-stats-extended.vercel.app/api?username=wassananisayuru-droid&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"
+      src="https://github-stats-extended.vercel.app/api?username=wassananisayuru-droid&show_icons=true&theme=algolia&include_all_commits=true&count_private=true&hide_border=true"
       height="165"
       alt="GitHub Stats"
     >
   </a>
   <a href="https://github.com/wassananisayuru-droid">
     <img
-      src="https://streak-stats.demolab.com?user=wassananisayuru-droid&theme=algolia"
+      src="https://streak-stats.demolab.com?user=wassananisayuru-droid&theme=algolia&hide_border=true"
       height="165"
       alt="GitHub Streak"
     >
@@ -115,7 +115,7 @@
   <br><br>
   <a href="https://github.com/wassananisayuru-droid">
     <img
-      src="https://github-stats-extended.vercel.app/api/top-langs/?username=wassananisayuru-droid&layout=donut&langs_count=10&theme=algolia"
+      src="https://github-stats-extended.vercel.app/api/top-langs/?username=wassananisayuru-droid&layout=donut&langs_count=6&theme=algolia&hide_border=true"
       height="165"
       alt="Top Programming Languages"
     >
