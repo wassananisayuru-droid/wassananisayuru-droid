@@ -105,6 +105,12 @@
   </a>
 </p>
 
-<p align="center">
-  <sub>Primary focus: <b>Java</b> (iCET PRF coursework) &amp; <b>SQL / MySQL</b> (UrbanMart DBMS scripts)</sub>
-</p>
+<div align="center">
+
+| Primary Stack | Highlights |
+| :--- | :--- |
+| **Java** | iCET PRF coursework (Salary System, Number Converter, Student Management) |
+| **SQL / MySQL** | UrbanMart DBMS scripts (Inspection, DDL, DML, Joins, DCL, TCL) |
+| **Web &amp; Design** | HTML, CSS, JavaScript, Figma, Logo &amp; Surface Pattern Design |
+
+</div>
