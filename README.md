@@ -70,47 +70,4 @@
 ### ⌨️ Programming Languages
 <p align="left">
   <a href="https://www.java.com" target="_blank"><img src="https://skillicons.dev/icons?i=java" alt="Java"></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"><img src="https://skillicons.dev/icons?i=js" alt="JavaScript"></a>
-</p>
-
-### 🎨 Frontend &amp; Design
-<p align="left">
-  <a href="https://html.spec.whatwg.org" target="_blank"><img src="https://skillicons.dev/icons?i=html" alt="HTML5"></a>
-  <a href="https://www.w3.org/Style/CSS/" target="_blank"><img src="https://skillicons.dev/icons?i=css" alt="CSS3"></a>
-  <a href="https://www.figma.com" target="_blank"><img src="https://skillicons.dev/icons?i=figma" alt="Figma"></a>
-</p>
-
-### 🛢️ Databases
-<p align="left">
-  <a href="https://www.mysql.com" target="_blank"><img src="https://skillicons.dev/icons?i=mysql" alt="MySQL"></a>
-</p>
-
-### 🛠️ Developer Tools &amp; Workflow
-<p align="left">
-  <a href="https://code.visualstudio.com" target="_blank"><img src="https://skillicons.dev/icons?i=vscode" alt="VS Code"></a>
-  <a href="https://git-scm.com" target="_blank"><img src="https://skillicons.dev/icons?i=git" alt="Git"></a>
-  <a href="https://github.com/wassananisayuru-droid" target="_blank"><img src="https://skillicons.dev/icons?i=github" alt="GitHub"></a>
-</p>
-
-<br>
-
-<!-- GITHUB STATS -->
-## <picture><img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Statistics.gif?raw=true" width="50px"></picture> GitHub Stats
-<p align="center">
-  <a href="https://github.com/wassananisayuru-droid">
-    <img height="165em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=wassananisayuru-droid&amp;show_icons=true&amp;theme=algolia&amp;include_all_commits=true&amp;count_private=true" alt="GitHub Stats">
-  </a>
-  <a href="https://github.com/wassananisayuru-droid">
-    <img height="165em" src="https://streak-stats.demolab.com?user=wassananisayuru-droid&amp;theme=algolia" alt="GitHub Streak">
-  </a>
-</p>
-
-<div align="center">
-
-| Primary Stack | Highlights |
-| :--- | :--- |
-| **Java** | iCET PRF coursework (Salary System, Number Converter, Student Management) |
-| **SQL / MySQL** | UrbanMart DBMS scripts (Inspection, DDL, DML, Joins, DCL, TCL) |
-| **Web &amp; Design** | HTML, CSS, JavaScript, Figma, Logo &amp; Surface Pattern Design |
-
-</div>
+  <a href="
