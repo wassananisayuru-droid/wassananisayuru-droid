@@ -97,8 +97,14 @@
 <!-- GITHUB STATS -->
 ## <picture><img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Statistics.gif?raw=true" width="50px"></picture> GitHub Stats
 <p align="center">
-  <a href="https://github.com/wassananisayuru-droid"><img height="165em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=wassananisayuru-droid&amp;show_icons=true&amp;theme=algolia&amp;include_all_commits=true&amp;count_private=true"></a>
-  <a href="https://github.com/wassananisayuru-droid"><img height="165em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=wassananisayuru-droid&amp;layout=compact&amp;langs_count=8&amp;theme=algolia"></a>
+  <a href="https://github.com/wassananisayuru-droid">
+    <img height="165em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=wassananisayuru-droid&amp;show_icons=true&amp;theme=algolia&amp;include_all_commits=true&amp;count_private=true" alt="GitHub Stats">
+  </a>
+  <a href="https://github.com/wassananisayuru-droid">
+    <img height="165em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=wassananisayuru-droid&amp;layout=compact&amp;langs_count=8&amp;theme=algolia" alt="Top Languages">
+  </a>
   <br>
-  <a href="https://github.com/wassananisayuru-droid"><img height="165em" src="https://streak-stats.demolab.com?user=wassananisayuru-droid&amp;theme=algolia"></a>
+  <a href="https://github.com/wassananisayuru-droid">
+    <img height="165em" src="https://streak-stats.demolab.com?user=wassananisayuru-droid&amp;theme=algolia" alt="GitHub Streak">
+  </a>
 </p>
