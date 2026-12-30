@@ -1,3 +1,4 @@
+
 <!-- PROFILE VIEWS COUNTER -->
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=wassananisayuru-droid&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views">
@@ -29,6 +30,7 @@
 
 <!-- SOCIAL MEDIA -->
 ### Connect with me:
+
 **Professional &amp; Developer Core:**<br>
 <a href="https://www.linkedin.com/in/w%E1%B4%80ss%E1%B4%80%C9%B4%E1%B4%80-fonseka-a99775438" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin" height="40" alt="LinkedIn"></a>&nbsp;&nbsp;
 <a href="https://github.com/wassananisayuru-droid" target="_blank"><img src="https://skillicons.dev/icons?i=github" height="40" alt="GitHub"></a>
@@ -96,16 +98,20 @@
 
 <!-- GITHUB STATS -->
 ## <picture><img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Statistics.gif?raw=true" width="50px"></picture> GitHub Stats
+
 <p align="center">
   <a href="https://github.com/wassananisayuru-droid">
-    <img height="165em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=wassananisayuru-droid&amp;show_icons=true&amp;theme=algolia&amp;include_all_commits=true&amp;count_private=true" alt="GitHub Stats">
+    <img height="165em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=wassananisayuru-droid&show_icons=true&theme=algolia&include_all_commits=true&count_private=true" alt="GitHub Stats">
   </a>
   <br>
+
+  <!-- UPDATED TOP LANGUAGES -->
   <a href="https://github.com/wassananisayuru-droid">
-    <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wassananisayuru-droid&amp;layout=compact&amp;langs_count=8&amp;theme=algolia" alt="Top Languages">
+    <img height="165em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=wassananisayuru-droid&layout=compact&langs_count=8&theme=algolia&hide_border=true&cache_seconds=1800" alt="Top Languages">
   </a>
   <br>
+
   <a href="https://github.com/wassananisayuru-droid">
-    <img height="165em" src="https://streak-stats.demolab.com?user=wassananisayuru-droid&amp;theme=algolia" alt="GitHub Streak">
+    <img height="165em" src="https://streak-stats.demolab.com?user=wassananisayuru-droid&theme=algolia" alt="GitHub Streak">
   </a>
 </p>
